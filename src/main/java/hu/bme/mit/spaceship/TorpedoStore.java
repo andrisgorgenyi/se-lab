@@ -28,6 +28,7 @@ public class TorpedoStore {
     }
   }
 
+  // new private Random variable for cleaner code
   private Random random = new Random();
 
   public boolean fire(int numberOfTorpedos){
